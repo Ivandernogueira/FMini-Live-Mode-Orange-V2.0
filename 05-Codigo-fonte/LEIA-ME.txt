@@ -1,0 +1,3 @@
+Código-fonte da base 1.0: disponível no repositório FMini-Live-Mode---Ivander-Nogueira-V1.0.
+O firmware 2.0 é distribuído compilado nesta pasta 01-Firmware.
+Baseado no FMini-1 de Guilherme Ruppert, sob GPL-3.0.

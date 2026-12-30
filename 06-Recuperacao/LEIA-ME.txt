@@ -1,0 +1,2 @@
+Para recuperar/restaurar, reinstale o firmware pelo site ou pelo M-Flasher.
+Faça backup dos seus presets antes de qualquer instalação.

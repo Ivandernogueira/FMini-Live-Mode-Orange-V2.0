@@ -1,0 +1,2 @@
+O editor roda no navegador (Chrome ou Edge), sem instalar programa.
+Use a pasta 03-Web ou o site: https://fmlivemode.ivander-nogueira.workers.dev/

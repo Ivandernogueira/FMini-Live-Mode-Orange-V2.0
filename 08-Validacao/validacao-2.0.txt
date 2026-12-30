@@ -1,0 +1,4 @@
+FMini Live Mode 2.0 Orange
+Arquivo: FMini-LiveMode-SMK37-Pro-2.0-Orange.fwsc
+SHA256: 4637f32d4cb0b1310dff296315ed9fe6c5ac1ba940ff1abf45ffabb0ace36980
+Aparelho: M-VAVE SMK-37 Pro (somente este modelo).
