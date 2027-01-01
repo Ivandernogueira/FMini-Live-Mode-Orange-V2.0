@@ -17,7 +17,7 @@ Esta é a versão **2.0 Orange** (tela laranja). As versões Purple e Orange sã
 ## Como instalar
 
 O jeito mais fácil é pelo site oficial:
-**https://fmlivemode.ivander-nogueira.workers.dev/**
+**https://fminilivemode.ivander-nogueira.workers.dev/**
 
 1. Faça backup dos seus presets (aba Backup do site)
 2. Conecte o SMK-37 Pro no USB e abra o site no Chrome ou Edge
@@ -44,5 +44,5 @@ Baseado no FMini-1 de Guilherme Ruppert. Distribuído sob a licença GPL-3.0 (ve
 O código-fonte da base 1.0 está no repositório FMini-Live-Mode---Ivander-Nogueira-V1.0;
 o firmware 2.0 é distribuído compilado.
 
-Site oficial: https://fmlivemode.ivander-nogueira.workers.dev/
+Site oficial: https://fminilivemode.ivander-nogueira.workers.dev/
 Instagram: @ivander.nogueira
